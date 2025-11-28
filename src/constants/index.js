@@ -22,7 +22,7 @@ export const servicesData = [
   {
     title: "DevOps & Cloud Solutions",
     description:
-      "Deploying software shouldn't be a gamble. I automate infrastructure, enforce security, and leverage cloud platforms (AWS/Azure) to keep your app running smoothly—24/7, at any scale.",
+      "Deploying applications shouldn’t be guesswork. I use modern DevOps practices and cloud platforms to automate workflows, secure your infrastructure, and ensure your application runs smoothly—24/7, even at scale.",
     items: [
       {
         title: "CI/CD Pipelines",
@@ -39,40 +39,39 @@ export const servicesData = [
     ],
   },
   {
-    title: "Security & Optimization",
+    title: "Data Science & Machine Intelligence",
     description:
-      "Slow or hacked apps destroy trust. I harden security (XSS/SQLI protection, OAuth) and optimize bottlenecks so your app stays fast, safe, and scalable as you grow.",
-    items: [
-      {
-        title: "Code Audits",
-        description: "(Refactoring, Tech Debt Cleanup)",
+      "Modern apps need more than code — they need intelligence.I explore Data Science, Machine Learning, and LLMs to analyze data, build smart features, and add AI-driven capabilities into my MERN and full-stack projects.",
+      items: [{
+        title: "Data Analysis",
+        description: "Cleaning, transforming, and understanding datasets to uncover patterns and insights.",
       },
       {
-        title: "Pen Testing",
-        description: "(Vulnerability Assessments)",
+        title: "Machine Learning Models",
+        description: "Experimenting with ML algorithms, model training, evaluation, and real-world applications",
       },
       {
-        title: "SEO Tech Stack",
-        description: "(SSR, Metadata, Structured Data)",
+        title: "LLM Integration",
+        description: "Working with embeddings, prompts, and AI APIs to bring natural-language intelligence into my apps.",
       },
     ],
   },
   {
-    title: "Web & Mobile Apps",
+    title: "AI-Powered Applications",
     description:
-      "A clunky interface can sink even the best ideas. I craft responsive, pixel perfect web and mobile apps (React Native/Flutter) that users love—bridging design and functionality seamlessly.",
+      "User experiences are evolving. I build modern MERN applications enhanced with AI-driven features—making products smarter, more intuitive, and future-ready.",
     items: [
       {
-        title: "Cross-Platform Apps",
-        description: "(Single codebase for iOS/Android/Web)",
+        title: "Intelligent Features",
+        description: "AI-assisted search, recommendations, chatbots, and automated workflows.",
       },
       {
-        title: "PWAs",
-        description: "(Offline mode, Push Notifications)",
+        title: "Context aware Interfaces",
+        description: "Using ML & LLMs to personalize interfaces based on user behavior and real-time data.",
       },
       {
-        title: "E-Commerce",
-        description: "(Checkout flows, Payment Gateways, Inventory APIs)",
+        title: "Data enhanced applications",
+        description: "Integrating datasets, analytics dashboards, and visual insights into full-stack apps.",
       },
     ],
   },
@@ -80,17 +79,14 @@ export const servicesData = [
 export const projects = [
   {
     id: 1,
-    name: "Mobile Accessories E-commerce",
+    name: "Built an e commerce Store for groceries",
     description:
-      "An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.",
-    href: "",
-    image: "/assets/projects/mobile-accessories-store.jpg",
+      "An online store specializing in in dresses , groceries, and fashion accessories with a sleek, modern design.",
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_webdevelopment-fullstack-reactjs-activity-7319611526753964032-vifx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
+    image: "/assets/projects/ecommerce_web.jpg",
     bgImage: "/assets/backgrounds/blanket.jpg",
     frameworks: [
       { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Node.js" },
-      { id: 4, name: "MongoDB" },
       { id: 5, name: "Tailwind CSS" },
     ],
   },
@@ -99,7 +95,7 @@ export const projects = [
     name: "Plant Shop E-commerce",
     description:
       "An online store specializing in rare and decorative plants with a clean, user-friendly interface.",
-    href: "",
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_webdevelopment-fullstack-reactjs-activity-7319611526753964032-vifx?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
     image: "/assets/projects/plant-shop.jpg",
     bgImage: "/assets/backgrounds/curtains.jpg",
     frameworks: [
@@ -111,71 +107,67 @@ export const projects = [
   },
   {
     id: 3,
-    name: "Apple Tech Marketplace",
+    name: "CEZAR ",
     description:
-      "An e-commerce platform for Apple products and accessories with deals and category filtering.",
-    href: "",
-    image: "/assets/projects/apple-tech-store.jpg",
+      "Build a website for our collage fest registration and information portal.",
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_webdevelopment-cezar-activity-7312394433356800000-Fgq6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
+    image: "/assets/projects/cezar.png",
     bgImage: "/assets/backgrounds/map.jpg",
     frameworks: [
-      { id: 1, name: "Blazor" },
-      { id: 2, name: "ASP.NET Core" },
+      { id: 1, name: "react.js" },
+      { id: 2, name: "JWT|Json web token" },
       { id: 3, name: "SQL Server" },
-      { id: 4, name: "Bootstrap" },
+      { id: 4, name: "Authentication" },
+
     ],
   },
-  {
+    {
     id: 4,
-    name: "Electronics & Gadgets Store",
+    name: " A Full Stack User Authentication System!",
     description:
-      "A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.",
-    href: "",
-    image: "/assets/projects/electronics-store.jpg",
-    bgImage: "/assets/backgrounds/poster.jpg",
+      "A secure user authentication system with registration, login, password hashing, and protected routes.",
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_pranavvaidya-activity-7329408205648748544-KMwO?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
+    image: "/assets/projects/zz1.png",
+    bgImage: "/assets/backgrounds/table.jpg",
     frameworks: [
-      { id: 1, name: "Vue.js" },
-      { id: 2, name: "Laravel" },
-      { id: 3, name: "MySQL" },
-      { id: 4, name: "SCSS" },
+      { id: 1, name: "React.js" },
+      { id: 2, name: "Tailwind CSS" },
+
     ],
   },
   {
     id: 5,
-    name: "Home Decor Marketplace",
+    name: "Employee Management System",
     description:
-      "A curated collection of designer home decor items, including furniture and artisan vases.",
-    href: "",
-    image: "/assets/projects/home-decor-store.jpg",
-    bgImage: "/assets/backgrounds/table.jpg",
+      "Built a secure and dynamic system where admins can Create, Read, Update, and Delete employee records — with full authentication and validation to protect sensitive data.",
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_webapp-crud-authentication-activity-7330951527781621761-V7E-?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
+    bgImage: "/assets/backgrounds/poster.jpg",
+    image: "/assets/projects/fs2.png",
     frameworks: [
-      { id: 1, name: "Angular" },
-      { id: 2, name: "Firebase" },
-      { id: 3, name: "GraphQL" },
-      { id: 4, name: "Material UI" },
+      { id: 1, name: "React.js" },
+      { id: 3, name: "MySQL" },
+      { id: 4, name: "SCSS" },
     ],
   },
+
   {
     id: 6,
-    name: "Digital Game Store",
-    description:
-      "A gaming platform featuring discounted titles, top sellers, and genre-based browsing.",
-    href: "",
-    image: "/assets/projects/game-store.jpg",
+    name: "CAMPUS EXPLORE PORTAL | social media platform for college students",
+    description: "Great platform as well as a startup idea for college students to explore their campus events, connect with peers, and stay updated on campus news. Also used for the hiring teams which vist the campus. Live demo  is provided below and for login details visit the linkedin post.",
+   
+    href: "https://www.linkedin.com/posts/pranav-vaidya-7b7825320_campus-explore-portal-just-launched-my-activity-7354564113097773056-IS98?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFFHqDsBaymZZGqrtHQyElMCIYuBD3LIWA0",
+    image: "/assets/projects/cep.png",
     bgImage: "/assets/backgrounds/curtains.jpg",
     frameworks: [
-      { id: 1, name: "Svelte" },
+      { id: 1, name: "React.js" },
       { id: 2, name: "Node.js" },
-      { id: 3, name: "MongoDB" },
-      { id: 4, name: "Chakra UI" },
+      { id: 3, name: "Express.js" },
+      { id: 4, name: " MySQL" },
     ],
   },
 ];
 export const socials = [
-  { name: "Instagram", href: "https://www.instagram.com/ali.sanatidev/reels/" },
-  {
-    name: "Youtube",
-    href: "https://www.youtube.com/channel/UCZhtUWTtk3bGJiMPN9T4HWA",
-  },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/ali-sanati/" },
-  { name: "GitHub", href: "https://github.com/Ali-Sanati" },
+  { name: "Instagram", href: "https://www.instagram.com/mr_pranu_1/" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/pranav-vaidya-7b7825320/" },
+  { name: "GitHub", href: "https://github.com/VaidyaPranav" },
 ];

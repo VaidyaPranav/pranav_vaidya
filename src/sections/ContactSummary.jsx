@@ -41,10 +41,10 @@ const ContactSummary = () => {
       <Marquee items={items} />
       <div className="overflow-hidden font-light text-center contact-text-responsive">
         <p>
-          “ Let’s build a <br />
-          <span className="font-normal">memorable</span> &{" "}
-          <span className="italic">inspiring</span> <br />
-          web application <span className="text-gold">together</span> “
+           Let’s build something<br />
+          <span className="font-normal">powerful ,</span> {" "}
+          <span className="italic">modern</span> <br />
+          and truly unforgettable<span className="text-gold"> together</span> 
         </p>
       </div>
       <Marquee

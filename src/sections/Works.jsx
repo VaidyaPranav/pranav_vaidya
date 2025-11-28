@@ -128,14 +128,30 @@ const Works = () => {
               className="absolute inset-0 hidden md:block duration-200 bg-black -z-10 clip-path"
             />
 
-            {/* title */}
-            <div className="flex justify-between px-10 text-black transition-all duration-500 md:group-hover:px-12 md:group-hover:text-white">
-              <h2 className="lg:text-[32px] text-[26px] leading-none">
-                {project.name}
-              </h2>
-              <Icon icon="lucide:arrow-up-right" className="md:size-6 size-5" />
-            </div>
-            {/* divider */}
+         
+                  <div className="flex justify-between px-10 text-black transition-all duration-500 md:group-hover:px-12 md:group-hover:text-white">
+                    <div className="flex flex-col gap-2">
+                    <h2 className="lg:text-[32px] text-[26px] leading-none">
+                      {project.name}
+                    </h2>
+                    <p>
+                      {project.description}
+                    </p>
+                    {project.href && (
+                      <a href={project.href} target="_blank" rel="noopener noreferrer" className="font-semibold underline hover:opacity-80 transition-opacity">
+                      More details
+                      </a>
+                    )}
+                    {project.liveDemoLink && (
+                      <a href={project.liveDemoLink} target="_blank" rel="noopener noreferrer" className="font-semibold underline hover:opacity-80 transition-opacity">
+                      Live Demo
+                      </a>
+                    )}
+                    </div>
+                    <br />
+                   
+                  </div>
+                  {/* divider */}
             <div className="w-full h-0.5 bg-black/80" />
             {/* framework */}
             <div className="flex px-10 text-xs leading-loose uppercase transtion-all duration-500 md:text-sm gap-x-5 md:group-hover:px-12">
