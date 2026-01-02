@@ -19,7 +19,7 @@ export const servicesData = [
       },
     ],
   },
-  {
+  /*{
     title: "DevOps & Cloud Solutions",
     description:
       "Deploying applications shouldn’t be guesswork. I use modern DevOps practices and cloud platforms to automate workflows, secure your infrastructure, and ensure your application runs smoothly—24/7, even at scale.",
@@ -37,9 +37,9 @@ export const servicesData = [
         description: "(Caching, Compression, Lighthouse 90+ Scores)",
       },
     ],
-  },
+  },*/
   {
-    title: "Data Science & Machine Intelligence",
+    title: " Exploring Data Science & Machine Intelligence",
     description:
       "Modern apps need more than code — they need intelligence.I explore Data Science, Machine Learning, and LLMs to analyze data, build smart features, and add AI-driven capabilities into my MERN and full-stack projects.",
       items: [{
@@ -56,6 +56,7 @@ export const servicesData = [
       },
     ],
   },
+  /*
   {
     title: "AI-Powered Applications",
     description:
@@ -74,7 +75,7 @@ export const servicesData = [
         description: "Integrating datasets, analytics dashboards, and visual insights into full-stack apps.",
       },
     ],
-  },
+  },*/
 ];
 export const projects = [
   {
