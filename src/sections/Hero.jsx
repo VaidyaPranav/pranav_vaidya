@@ -10,8 +10,28 @@ const Hero = () => {
   return (
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
-        subTitle={"404 No Bugs Found"}
-      title={"VAIDYA   PRANAV"}
+        subTitle={
+          <div className="inline-flex items-center gap-4">
+            <a
+              href="/resume/VAIDYA PRANAV (1).pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 hover:opacity-80 transition-opacity"
+            >
+              <span>👁️ View resume</span>
+            </a>
+            <a
+              href="/resume/VAIDYA PRANAV (1).pdf"
+              download
+              className="inline-flex items-center gap-2 hover:opacity-80 transition-opacity"
+            >
+              <span>📥 Download my resume</span>
+            </a>
+          </div>
+        }
+        
+
+        title={"VAIDYA   PRANAV"}
         text={text}
         textColor={"text-black"}
       />
